@@ -102,20 +102,21 @@ h2 { margin: 0; font-size: clamp(36px, 4.5vw, 54px); line-height: 1.13; letter-s
 .project-reverse .project-preview { order: 2; }
 .project-preview { position: relative; min-height: 360px; overflow: hidden; display: grid; place-items: center; padding: 32px; background: #171717; }
 .preview-arena { background: radial-gradient(ellipse at 65% 45%, rgba(255,48,56,.17), transparent 52%), #0b0b0c; }
-.flash-project-card .flash-preview { min-height: 580px; overflow: visible; padding: 0; display: grid; place-items: center; background: radial-gradient(ellipse at 55% 48%,rgba(255,48,56,.2),transparent 42%),radial-gradient(ellipse at 50% 58%,rgba(0,0,0,.78),transparent 70%); }
-.flash-project-card .flash-phone-stage { position: relative; inset: auto; width: 100%; min-height: 580px; display: grid; place-items: center; perspective: 1400px; }
-.flash-project-card .flash-phone { position: relative; box-sizing: border-box; width: 300px; height: 520px; max-width: 100%; overflow: visible; padding: 0; border: 1px solid #a3a4a8; border-radius: 44px; background: linear-gradient(135deg,#e5e5e8 0%,#85868c 5%,#25262a 12%,#77787e 48%,#303136 86%,#c1c2c6 100%); box-shadow: 0 30px 76px rgba(0,0,0,.68),0 0 46px rgba(255,48,56,.2),inset 0 0 0 1px rgba(255,255,255,.2); transform: perspective(1200px) rotateY(-8deg) rotateX(2deg) rotateZ(-1deg); transition: transform .55s cubic-bezier(.2,.7,.2,1),box-shadow .55s cubic-bezier(.2,.7,.2,1); }
+.flash-project-card .flash-preview { min-height: 650px; overflow: visible; padding: 0; display: grid; place-items: center; background: radial-gradient(ellipse at 55% 48%,rgba(255,48,56,.2),transparent 42%),radial-gradient(ellipse at 50% 58%,rgba(0,0,0,.78),transparent 70%); }
+.flash-project-card .flash-phone-stage { position: relative; inset: auto; width: 100%; min-height: 650px; display: grid; place-items: center; perspective: 1400px; }
+.flash-project-card .flash-phone { position: relative; box-sizing: border-box; width: 300px; height: 602px; max-width: 100%; overflow: visible; padding: 0; border: 1px solid #a3a4a8; border-radius: 44px; background: linear-gradient(135deg,#e5e5e8 0%,#85868c 5%,#25262a 12%,#77787e 48%,#303136 86%,#c1c2c6 100%); box-shadow: 0 30px 76px rgba(0,0,0,.68),0 0 46px rgba(255,48,56,.2),inset 0 0 0 1px rgba(255,255,255,.2); transform: perspective(1200px) rotateY(-8deg) rotateX(2deg) rotateZ(-1deg); transition: transform .55s cubic-bezier(.2,.7,.2,1),box-shadow .55s cubic-bezier(.2,.7,.2,1); }
 .flash-phone::before,.flash-phone::after { position: absolute; z-index: 3; left: -3px; width: 3px; border-radius: 3px 0 0 3px; background: linear-gradient(90deg,#292a2e,#b6b7bb,#55565b); box-shadow: 0 1px 2px rgba(0,0,0,.5); content: ""; }
 .flash-phone::before { top: 108px; height: 45px; box-shadow: 0 58px 0 -1px #6b6c71,0 100px 0 -1px #6b6c71; }
 .flash-phone::after { top: 146px; left: auto; right: -3px; width: 3px; height: 70px; border-radius: 0 3px 3px 0; }
-.flash-phone-screen { position: absolute; inset: 6px; box-sizing: border-box; overflow: hidden; padding-top: 28px; border: 1px solid #070708; border-radius: 38px; background: #f4f5f7; }
-.flash-phone-screen::before { position: absolute; top: 0; left: 0; right: 0; height: 28px; background: linear-gradient(180deg,#15171a,#272a30); content: ""; }
+.flash-phone-screen { position: absolute; inset: 6px; box-sizing: border-box; display: grid; grid-template-rows: 28px minmax(0,1fr); overflow: hidden; border: 1px solid #070708; border-radius: 38px; background: #f4f5f7; }
+.flash-status-zone { background: linear-gradient(180deg,#15171a,#272a30); }
+.flash-screen-content { width: auto; height: 100%; max-width: 100%; min-height: 0; aspect-ratio: 649 / 1280; justify-self: center; overflow: hidden; background: #f4f5f7; }
 .flash-preview .dynamic-island { position: absolute; z-index: 2; top: 13px; left: 50%; width: 38%; height: 13px; border: 1px solid rgba(255,255,255,.08); border-radius: 999px; background: #030304; box-shadow: 0 1px 3px rgba(0,0,0,.65); transform: translateX(-50%); pointer-events: none; }
 .flash-preview .dynamic-island::after { position: absolute; top: 2px; right: 7px; width: 7px; height: 7px; border-radius: 50%; background: radial-gradient(circle at 35% 35%,#778294,#18202c 58%,#08090b 82%); box-shadow: 0 0 4px rgba(135,161,205,.4); content: ""; }
 .flash-phone, .screenshot-window { transition: box-shadow .45s cubic-bezier(.2,.7,.2,1); }
 .project-screenshot { display: block; transition: transform .45s cubic-bezier(.2,.7,.2,1); }
 .project-card:hover .project-screenshot { transform: scale(1.025); }
-.screenshot-mobile { position: relative; z-index: 1; width: 100%; height: 100%; border-radius: 30px; object-fit: contain; object-position: center; background: #f4f5f7; }
+.screenshot-mobile { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; background: #f4f5f7; }
 .screenshot-window { box-sizing: border-box; position: relative; width: min(100%, 500px); height: 245px; overflow: hidden; margin-top: 22px; padding: 0; border: 1px solid #3b3b3b; background: #0b0b0c; box-shadow: 0 25px 55px rgba(0,0,0,.45); }
 .screenshot-window .browser-bar { top: 0; left: 0; right: 0; z-index: 1; height: 30px; border-radius: 0; }
 .screenshot-window .screenshot-wide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
@@ -187,7 +188,7 @@ h2 { margin: 0; font-size: clamp(36px, 4.5vw, 54px); line-height: 1.13; letter-s
 .project-note { font-size: 15px; }
 .project-overline { font-size: 12px; }
 .preview-caption { font-size: 10px; }
-@media (max-width: 950px) { .flash-project-card.project-card { grid-template-columns: 1fr; gap: 0; } .flash-project-card .flash-preview { min-height: 490px; padding: 0; } .flash-project-card .flash-phone-stage { min-height: 490px; } .flash-project-card .flash-phone { width: 240px; height: 440px; } .flash-project-card .project-info { padding: 29px 24px 32px; } }
+@media (max-width: 950px) { .flash-project-card.project-card { grid-template-columns: 1fr; gap: 0; } .flash-project-card .flash-preview { min-height: 530px; padding: 0; } .flash-project-card .flash-phone-stage { min-height: 530px; } .flash-project-card .flash-phone { width: 240px; height: 486px; } .flash-project-card .project-info { padding: 29px 24px 32px; } }
 @media (max-width: 760px) { .project-details summary, .project-details p { font-size: 15px; } .service-meta { font-size: 13px; } .project-tags span { font-size: 13px; } .screenshot-window { height: 225px; margin-top: 0; } .portfolio-window.screenshot-window, .zoo-window.screenshot-window { min-height: 0; height: 225px; margin-top: 0; } }
 @media (max-width: 430px) { .screenshot-window { height: 195px; } .portfolio-window.screenshot-window, .zoo-window.screenshot-window { height: 195px; } }
 @media (prefers-reduced-motion: reduce) { .project-screenshot { transition: none; } }
